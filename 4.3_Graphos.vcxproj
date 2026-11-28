@@ -124,10 +124,12 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="4.3_Graphos.cpp" />
+    <ClCompile Include="BST.cpp" />
     <ClCompile Include="Graphos.cpp" />
     <ClCompile Include="Read.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="BST.h" />
     <ClInclude Include="Graphos.h" />
     <ClInclude Include="Read.h" />
   </ItemGroup>

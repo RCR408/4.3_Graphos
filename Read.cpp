@@ -52,3 +52,15 @@ int Read::Max_Fan_Out(std::string& id_max) {
     return max;
 }
 
+void Read::Suspects_To_BotMaster(int limit,Node*& tree) {
+    for (auto& temp : map) {
+        conteos[temp.first] = temp.second.size();
+    }
+
+    for (auto& temp : conteos) {
+        BST::insertTree(temp.second, temp.first, tree);
+    }
+    int i = 0;
+
+    BST::inorder_reverse(tree, limit, i);
+}
